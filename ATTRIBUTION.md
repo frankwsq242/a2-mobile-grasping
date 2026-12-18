@@ -14,6 +14,13 @@ the repository's MIT license. The files below keep their original licenses.
 `piper_description` ([agilexrobotics/piper_ros](https://github.com/agilexrobotics/piper_ros), MIT) next to
 `a2_description`; it is not shipped here.
 
+## Training code and A2 MJCF (`training/a2_supermimic/`)
+
+| Part | Source | License |
+|---|---|---|
+| SuperMimic learner (buffer, state bridge, terrain, train loop; adapted) | [Zhengtianjin/go2-supermimic](https://github.com/Zhengtianjin/go2-supermimic) | MIT, `LICENSE_go2_supermimic` |
+| `robot/a2*.xml` (A2 MJCF, actuators) | Unitree's `unitree_rl_mjlab` | Apache-2.0, `robot/LICENSE_unitree_rl_mjlab` |
+
 ## Object meshes (`assets/meshes/`, `assets/usd/`)
 
 All from Sketchfab via Objaverse, licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

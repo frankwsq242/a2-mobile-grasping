@@ -1,0 +1,30 @@
+{
+ "cycles": 3100,
+ "rate_hz": 50.0,
+ "inference_ms_p50_p99_max": [
+  0.243,
+  0.281,
+  0.619
+ ],
+ "cycle_work_ms_p50_p99_max": [
+  0.46,
+  0.591,
+  0.881
+ ],
+ "wake_jitter_ms_p50_p99_max": [
+  0.0,
+  0.152,
+  0.459
+ ],
+ "send_ms_p50_p99_max": [
+  0.041,
+  0.083,
+  0.113
+ ],
+ "transport": "udp",
+ "stale_cycles": 0,
+ "damping": null,
+ "cpu_load": 0,
+ "ort_threads": 1,
+ "policy": "policy_a2_ft2.onnx"
+}

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect width="720" height="300" rx="10" fill="#ffffff"/>
+<text x="24.0" y="26.0" font-size="15" fill="#191919" text-anchor="start" font-weight="600">Seeded Isaac sweep: runs completed out of 100</text>
+<text x="24.0" y="45.0" font-size="12" fill="#666666" text-anchor="start" font-weight="400">2 seed sets x 5 delays (0-25 ms) x 10 runs, randomised start, gait phase, arm pose, noise</text>
+<line x1="24.0" y1="68.0" x2="46.0" y2="68.0" stroke="#257de0" stroke-width="2.5"/>
+<text x="52.0" y="72.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Course A, stairs-up stretch</text>
+<line x1="268.4" y1="68.0" x2="290.4" y2="68.0" stroke="#f47230" stroke-width="2.5"/>
+<text x="296.4" y="72.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Course C</text>
+<line x1="180.0" y1="86.0" x2="180.0" y2="256.0" stroke="#b3b3b3" stroke-width="1"/>
+<text x="180.0" y="272.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<line x1="297.5" y1="86.0" x2="297.5" y2="256.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="297.5" y="272.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">25</text>
+<line x1="415.0" y1="86.0" x2="415.0" y2="256.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="415.0" y="272.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">50</text>
+<line x1="532.5" y1="86.0" x2="532.5" y2="256.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="532.5" y="272.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">75</text>
+<line x1="650.0" y1="86.0" x2="650.0" y2="256.0" stroke="#e6e6e6" stroke-width="1"/>
+<text x="650.0" y="272.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="400">100</text>
+<text x="168.0" y="113.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">v6c (distilled student)</text>
+<path d="M180.0,92.0 H556.7 Q560.7,92.0 560.7,96.0 V104.0 Q560.7,108.0 556.7,108.0 H180.0 Z" fill="#257de0"/>
+<text x="566.7" y="104.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">81</text>
+<path d="M180.0,110.0 H608.4 Q612.4,110.0 612.4,114.0 V122.0 Q612.4,126.0 608.4,126.0 H180.0 Z" fill="#f47230"/>
+<text x="618.4" y="122.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">92</text>
+<text x="168.0" y="171.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">ft1m (PPO fine-tune)</text>
+<path d="M180.0,150.0 H627.2 Q631.2,150.0 631.2,154.0 V162.0 Q631.2,166.0 627.2,166.0 H180.0 Z" fill="#257de0"/>
+<text x="637.2" y="162.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">96</text>
+<path d="M180.0,168.0 H613.1 Q617.1,168.0 617.1,172.0 V180.0 Q617.1,184.0 613.1,184.0 H180.0 Z" fill="#f47230"/>
+<text x="623.1" y="180.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">93</text>
+<text x="168.0" y="229.0" font-size="12" fill="#191919" text-anchor="end" font-weight="600">ft2 (fine-tune, std floor 0.2)</text>
+<path d="M180.0,208.0 H646.0 Q650.0,208.0 650.0,212.0 V220.0 Q650.0,224.0 646.0,224.0 H180.0 Z" fill="#257de0"/>
+<text x="656.0" y="220.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">100</text>
+<path d="M180.0,226.0 H646.0 Q650.0,226.0 650.0,230.0 V238.0 Q650.0,242.0 646.0,242.0 H180.0 Z" fill="#f47230"/>
+<text x="656.0" y="238.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">100</text>
+</svg>

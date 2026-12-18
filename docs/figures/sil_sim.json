@@ -1,0 +1,27 @@
+{
+ "seconds": 75.0,
+ "first_command_at_s": 0.6350000000000005,
+ "commands_applied": 3100,
+ "round_trip_ms_p50_p95_p99_max": [
+  4.84,
+  5.14,
+  5.54,
+  9.92
+ ],
+ "extra_delay_ms": 0.0,
+ "extra_jitter_ms": 0.0,
+ "stale_events": 1,
+ "damping_s": 12.29,
+ "falls_at_s": [],
+ "in_control_s": 62.1,
+ "vx_tracking_err_mps": 0.027,
+ "wz_tracking_err_rps": 0.041,
+ "distance_m": 19.49,
+ "pacing": {
+  "real_time_factor": 1.0,
+  "max_lag_s": 0.0,
+  "steps_behind": 0
+ },
+ "arm": "AIRBOT Play + G2 (folded)",
+ "mass_kg": 44.46
+}

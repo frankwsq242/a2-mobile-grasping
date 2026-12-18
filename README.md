@@ -9,6 +9,32 @@ This was built for the ATEC 2026 real-world final, an outdoor autonomous mobile-
 competition course and the venue data are not part of this repository: the grasp scene here is a flat or
 randomised ground with one item in front of the robot.
 
+```mermaid
+flowchart LR
+    subgraph LOCO["Locomotion"]
+        T1["PPO teacher<br/>with height scan"] --> T2["blind student<br/>DAgger"] --> T3["PPO fine-tune<br/>ft2 ONNX"]
+    end
+    subgraph TEST["Sim to robot computer"]
+        V1["SIL<br/>MuJoCo + deploy loop"] --> V2["HIL<br/>Jetson Orin"] --> V3["HIL over<br/>Unitree DDS"]
+    end
+    subgraph GRASP["Grasping"]
+        G1["scripted expert<br/>demos"] --> G2["LeRobot<br/>dataset"] --> G3["ACT /<br/>flow matching"] --> G4["closed-loop eval<br/>in the Isaac twin"]
+    end
+    T3 --> V1
+    T3 -. "legs under the arm" .-> G4
+    V3 --> R(["Unitree A2 + AIRBOT"])
+    G4 --> R
+```
+
+**Engineering write-up:** [docs/hil_sil.md](docs/hil_sil.md) covers the SIL / HIL test ladder, latency
+injection, the seeded hard-terrain sweep that found the blind student's stair weakness, and the Unitree DDS
+fast path, with flowcharts and the measured results.
+
+| | |
+|---|---|
+| ![Tracking error vs round trip](docs/figures/latency.svg) | ![Seeded Isaac sweep](docs/figures/sweep.svg) |
+| ![One SIL run](docs/figures/sil_track.svg) | ![DDS cost on the Orin](docs/figures/dds.svg) |
+
 ## Layout
 
 | Path | What |
@@ -18,7 +44,12 @@ randomised ground with one item in front of the robot.
 | `assets/robots/` | A2 and AIRBOT Play + G2 URDFs and meshes (third-party, see `ATTRIBUTION.md`) |
 | `assets/meshes/`, `assets/usd/` | graspable items: cups, paper bags, food container, watermelon rind (CC BY, see `ATTRIBUTION.md`) |
 | `results/a2_policy/policy_a2_ft2.onnx` | A2 leg policy (velocity command + proprioception -> 12 joint targets) used by the twin |
-| `scripts/` | the server pipelines used for the results below: record -> convert -> train -> eval |
+| `a2_twin/hil/` | HIL wire format, UDP / Unitree DDS transport, raw-CDR encoder and decoder with a fast CRC |
+| `scripts/hil_sim.py`, `scripts/hil_robot.py` | real-time MuJoCo A2 (PC side) and the deploy loop (robot-computer side); run both on one PC for SIL |
+| `training/` | leg-policy training in mjlab: SuperMimic port, PPO teacher, DAgger student, PPO fine-tune, evaluation |
+| `tests/` | robot interface, sensor model, CDR byte-compatibility with the Unitree SDK |
+| `scripts/*.sh` | the server pipelines used for the grasp results below: record -> convert -> train -> eval |
+| `docs/` | the SIL / HIL write-up and its figures (`docs/figures/make_figures.py`) |
 
 ## Pipeline (run from the repo root)
 
@@ -50,5 +81,5 @@ expert's wrist must jump half a turn, and in grasps that slip on the lift.
 
 ## License
 
-MIT for the code and the leg policy. Robot descriptions and item meshes keep their own licenses: see
+MIT for the code and the leg policy (`training/` also keeps the MIT notice of go2-supermimic and the Apache-2.0 notice of Unitree's A2 MJCF). Robot descriptions and item meshes keep their own licenses: see
 [`ATTRIBUTION.md`](ATTRIBUTION.md).
