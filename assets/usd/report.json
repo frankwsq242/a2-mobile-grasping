@@ -1,0 +1,130 @@
+{
+ "milk_tea_cup": {
+  "usd": "assets/usd/milk_tea_cup/milk_tea_cup.usd",
+  "extent": [
+   0.09,
+   0.09,
+   0.165
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.09,
+   0.09,
+   0.165
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "watermelon_rind": {
+  "usd": "assets/usd/watermelon_rind/watermelon_rind.usd",
+  "extent": [
+   0.2,
+   0.06,
+   0.035
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.2,
+   0.06,
+   0.035
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "food_container": {
+  "usd": "assets/usd/food_container/food_container.usd",
+  "extent": [
+   0.2,
+   0.11,
+   0.065
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.2,
+   0.11,
+   0.065
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "red_paper_bag": {
+  "usd": "assets/usd/red_paper_bag/red_paper_bag.usd",
+  "extent": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "purple_paper_bag": {
+  "usd": "assets/usd/purple_paper_bag/purple_paper_bag.usd",
+  "extent": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "red_solo_cup": {
+  "usd": "assets/usd/red_solo_cup/red_solo_cup.usd",
+  "extent": [
+   0.095,
+   0.095,
+   0.12
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.095,
+   0.095,
+   0.12
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "travel_cup": {
+  "usd": "assets/usd/travel_cup/travel_cup.usd",
+  "extent": [
+   0.09,
+   0.09,
+   0.15
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.09,
+   0.09,
+   0.15
+  ],
+  "up": "Z",
+  "ok": true
+ },
+ "milk_carton": {
+  "usd": "assets/usd/milk_carton/milk_carton.usd",
+  "extent": [
+   0.07,
+   0.07,
+   0.21
+  ],
+  "min_z": -0.0,
+  "expected": [
+   0.07,
+   0.07,
+   0.21
+  ],
+  "up": "Z",
+  "ok": true
+ }
+}

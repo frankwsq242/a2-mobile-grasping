@@ -1,0 +1,194 @@
+{
+ "milk_tea_cup": {
+  "file": "milk_tea_cup.glb",
+  "target": true,
+  "category": "milk_tea_cup",
+  "size": [
+   0.09,
+   0.09,
+   0.165
+  ],
+  "final_extent_zup": [
+   0.09,
+   0.09,
+   0.165
+  ],
+  "mass": 0.21,
+  "collision": "convex_hull",
+  "source": "objaverse:6b3afe782b204dfba87a03ddaf222958",
+  "note": "500 ml paper cup with sealed lid, 200 g added (GUIDE); size of a typical 500 ml cup (ASSUMED)",
+  "uid": "6b3afe782b204dfba87a03ddaf222958",
+  "name": "Paper Coffee Cup",
+  "license": "by",
+  "author": "jashmcirwin",
+  "url": "https://sketchfab.com/3d-models/6b3afe782b204dfba87a03ddaf222958"
+ },
+ "watermelon_rind": {
+  "file": "watermelon_rind.glb",
+  "target": true,
+  "category": "watermelon_rind",
+  "size": [
+   0.2,
+   0.06,
+   0.035
+  ],
+  "final_extent_zup": [
+   0.2,
+   0.06,
+   0.035
+  ],
+  "mass": 0.15,
+  "collision": "convex_decomposition",
+  "source": "objaverse:948a560ee9ba4f19a8b1265affb6861a",
+  "note": "eaten slice lying skin down: length 20 cm, width 6 cm (GUIDE); 3.5 cm tall, 150 g (ASSUMED)",
+  "uid": "948a560ee9ba4f19a8b1265affb6861a",
+  "name": "Cut Watermelon",
+  "license": "by",
+  "author": "HanSoloSnipe",
+  "url": "https://sketchfab.com/3d-models/948a560ee9ba4f19a8b1265affb6861a"
+ },
+ "food_container": {
+  "file": "food_container.glb",
+  "target": true,
+  "category": "food_container",
+  "size": [
+   0.2,
+   0.11,
+   0.065
+  ],
+  "final_extent_zup": [
+   0.2,
+   0.11,
+   0.065
+  ],
+  "mass": 0.12,
+  "collision": "convex_hull",
+  "source": "objaverse:3b0493f7f22540c0844d01b3e10061ff",
+  "note": "closed clamshell 20x11x6.5 cm (reference photo); scanned foam box; 100 g contents + box",
+  "uid": "3b0493f7f22540c0844d01b3e10061ff",
+  "name": "Compostable Burger Box .::RAWscan::.",
+  "license": "by",
+  "author": "spogna",
+  "url": "https://sketchfab.com/3d-models/3b0493f7f22540c0844d01b3e10061ff"
+ },
+ "red_paper_bag": {
+  "file": "red_paper_bag.glb",
+  "target": true,
+  "category": "red_paper_bag",
+  "size": [
+   0.13,
+   0.095,
+   0.27
+  ],
+  "final_extent_zup": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "mass": 0.13,
+  "collision": "convex_decomposition",
+  "source": "objaverse:4711c516a9d04f0c8892752ad82b1f12",
+  "note": "13 x 9.5 x 27 cm body, 100 g added (GUIDE); handles on top",
+  "uid": "4711c516a9d04f0c8892752ad82b1f12",
+  "name": "Renova Shopping Bag",
+  "license": "by",
+  "author": "bahasukkar",
+  "url": "https://sketchfab.com/3d-models/4711c516a9d04f0c8892752ad82b1f12"
+ },
+ "purple_paper_bag": {
+  "file": "purple_paper_bag.glb",
+  "target": false,
+  "category": null,
+  "size": [
+   0.13,
+   0.095,
+   0.27
+  ],
+  "final_extent_zup": [
+   0.13,
+   0.095,
+   0.325
+  ],
+  "mass": 0.13,
+  "collision": "convex_decomposition",
+  "source": "objaverse:4711c516a9d04f0c8892752ad82b1f12",
+  "note": "purple variant shown next to the red bag in the guide",
+  "uid": "4711c516a9d04f0c8892752ad82b1f12",
+  "name": "Renova Shopping Bag",
+  "license": "by",
+  "author": "bahasukkar",
+  "url": "https://sketchfab.com/3d-models/4711c516a9d04f0c8892752ad82b1f12"
+ },
+ "red_solo_cup": {
+  "file": "red_solo_cup.glb",
+  "target": false,
+  "category": null,
+  "size": [
+   0.095,
+   0.095,
+   0.12
+  ],
+  "final_extent_zup": [
+   0.095,
+   0.095,
+   0.12
+  ],
+  "mass": 0.02,
+  "collision": "convex_hull",
+  "source": "objaverse:22798b1b",
+  "note": "plastic party cup",
+  "uid": "22798b1b718749608a0e729d576727a4",
+  "name": "Solo Cup",
+  "license": "by",
+  "author": "idyllKingdom",
+  "url": "https://sketchfab.com/3d-models/22798b1b718749608a0e729d576727a4"
+ },
+ "travel_cup": {
+  "file": "travel_cup.glb",
+  "target": false,
+  "category": null,
+  "size": [
+   0.09,
+   0.09,
+   0.15
+  ],
+  "final_extent_zup": [
+   0.09,
+   0.09,
+   0.15
+  ],
+  "mass": 0.03,
+  "collision": "convex_hull",
+  "source": "objaverse:d53a41cb68c7420aaaa05f44ca0197b6",
+  "note": "white coffee cup with lid",
+  "uid": "d53a41cb68c7420aaaa05f44ca0197b6",
+  "name": "Travel Coffee Cup",
+  "license": "by",
+  "author": "oliver.tommy",
+  "url": "https://sketchfab.com/3d-models/d53a41cb68c7420aaaa05f44ca0197b6"
+ },
+ "milk_carton": {
+  "file": "milk_carton.glb",
+  "target": false,
+  "category": null,
+  "size": [
+   0.07,
+   0.07,
+   0.21
+  ],
+  "final_extent_zup": [
+   0.07,
+   0.07,
+   0.21
+  ],
+  "mass": 0.05,
+  "collision": "convex_hull",
+  "source": "objaverse:f0bd42a4",
+  "note": "empty 1 L carton",
+  "uid": "f0bd42a4435e456a842cdb86a393ff1f",
+  "name": "BudmanFlorencia_C3_leche_leky",
+  "license": "by",
+  "author": "florbu",
+  "url": "https://sketchfab.com/3d-models/f0bd42a4435e456a842cdb86a393ff1f"
+ }
+}
